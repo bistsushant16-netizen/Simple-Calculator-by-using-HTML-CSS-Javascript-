@@ -2,9 +2,6 @@
 
 A clean, lightweight web-based calculator built with pure HTML, CSS, and JavaScript. It supports basic arithmetic operations in a centered, grid-based layout.
 
-## User Interface
-
-![Calculator UI](Calculator%20UI.png)
 
 ## Features
 
